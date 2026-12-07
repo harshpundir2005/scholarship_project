@@ -168,8 +168,3 @@ http://localhost/smart-scholarship/
 - Cloud deployment
 - Mobile-friendly application
 
-## Author
-
-**Devaki A**
-
-Computer Science and Engineering
